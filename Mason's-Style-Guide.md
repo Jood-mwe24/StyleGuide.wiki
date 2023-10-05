@@ -85,7 +85,7 @@ use linking instead of reacting the same thing.
 make it simplified and stereotype-free
 
 
-### 15 - ًًWhen uncertain, Google would be a great help
+### 15 - When Uncertain, Google would be a great help
 a lot of sources and helpful references can be found
 
 
