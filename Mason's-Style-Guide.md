@@ -37,58 +37,48 @@ The Mason’s Style Guide aims to provide a guide to writing and formatting docu
 |ْYou can use search tool to find what you are looking for  | You can use the inquiry mechanisms to find the desired result |
 
 
-### 5 - Use Short Sentences 
+### 5 - Don't use acronyms when writing
 | Do | Don't |
 |---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+| You should contact technical support as soon as possible  |You should contact technical support ASAP |
 
 
-### 6 - Use Short Sentences 
+### 6 - No contractions using
 | Do | Don't |
 |---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+|You will find it on the top of the right corner  | You'll find it on the top of the right corner |
 
 
-### 7 - Use Short Sentences 
+### 7 - Explain the action first before showing how to do it .
 | Do | Don't |
 |---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+|To add you new address, press on the button "new address" | Click on "new address" to add your new address |
 
 
-### 8 - Use Short Sentences 
+### 8 - Always use affirmative  
 | Do | Don't |
 |---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+|Please enter numbers only   | Don't enter letters and objects, only numbers |
 
 
-### 9 - Use Short Sentences 
-| Do | Don't |
-|---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+### 9 - Using numbers lists for steps with images
+whenever there is steps use the numbers list to organize with images for each step so it can be easier and faster.
 
 
-### 10 - Use Short Sentences 
-| Do | Don't |
-|---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+### 10 - Use short videos to explain entering details
+visual people will find it easier to watch a video rather than reading text
 
 
-### 11 - Use Short Sentences 
-| Do | Don't |
-|---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+### 11 - Use tables to Explain examples
+using tables will sections and organize the example well.
 
 
-### 12 - Use Short Sentences 
-| Do | Don't |
-|---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+### 12 - Use a correct terminology 
+using a correct and consistent terminology enhance the precision of the documentation.
 
 
-### 13 - Use Short Sentences 
-| Do | Don't |
-|---|---|
-|Invalid Data. Please Try Again.  | The entered data are not valid please enter the user name and the password again.|
+### 13 - No Repetition !
+use linking instead of reacting the same thing.
 
 
 ### 14 - Don't use a specific stereotype.
