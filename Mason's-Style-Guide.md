@@ -19,6 +19,8 @@ The Mason’s Style Guide aims to provide a guide to writing and formatting docu
 - the graphics colors has to match the websites theme color ( as provided below "the gradient of colors" )
 
 
+![image](https://github.com/Jood-mwe24/StyleGuide/blob/main/Stripe-Gradient-HD-Wallpaper-7426.png)
+
 - Add visuals once needed for ease
 - Each visual has to have a black boarder 
 
